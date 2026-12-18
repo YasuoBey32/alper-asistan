@@ -1,0 +1,16 @@
+{
+  "name": "alper-asistan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ALPER — Türkçe sesli kişisel asistan (Gemini beyni, kamera, el kontrolü, gündem brifingi, güvenlik paneli)",
+  "author": "Yusuf Alper (https://yusufalper.com.tr)",
+  "license": "MIT",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix web run build",
+    "start": "npm run build && npm --prefix server start",
+    "check": "node scripts/smoke.mjs"
+  }
+}
